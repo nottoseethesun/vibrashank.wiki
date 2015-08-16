@@ -1,5 +1,10 @@
 Welcome to the vibrashank wiki!
 
+# Project Links
+
+See https://github.com/christopherbalz/vibrashank#links
+
+
 # Architecture Priorities
 
 * When data changes, the app (built with this framework) will re-render.
@@ -12,8 +17,14 @@ Welcome to the vibrashank wiki!
   * Flux introduces a lot of boilerplate and is more of an object-oriented concept that doesn't fit as well with data-flow architecture as channels do.
 * Avoid "promise"-style and "then"-style api's in favor of asynchronous channels.
   * This will keep the code simple, shorter, easier to read, and easier to debug (see `js-csp`).
+* Try to re-use existing tools wherever possible: For example, perhaps we can use Reagent as the React interface, saving us time to build that.  The challenge with that approach would be integrating the Cursor.
 
 # Code Idiom
 
 * Objects are okay, but always re-compute (including re-render) instead of store, where possible.
 * Use jsx if possible, but never inside of complex JavaScript: Move complex javascript out into its own files.
+
+
+# Build and Infrastructure
+
+* Because native ClojureScript is still in its infancy, we'll use the Java-based ClojureScript.
