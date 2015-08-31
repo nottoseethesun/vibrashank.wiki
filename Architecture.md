@@ -1,5 +1,9 @@
 # Layer View
 
+## Overview
+All the code described here can run on the Web browser.  This code can be initially served from a Web server, and can fetch data updates from remote http-based endpoints.  The system can optionally make updates onto the Web browser's screen area, via tools that provide high-fidelity access to the W3C DOM and HTML.  CSS files can be pulled in as well by the Web page that requires this system, and will work as expected, but are orthogonal to this system.
+
+## Detail
 A global, static class that is a React/Reagent/hiccup component, Vibrashank, provides all the framework resources.
 
 This static class, the Vibrashank component, owns a single cursor that it offers the following getters and setters to (in pseudo-code, as are all the code references here):
