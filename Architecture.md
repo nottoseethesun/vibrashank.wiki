@@ -2,7 +2,7 @@
 
 A global, static class that is a React/Reagent/hiccup component, Vibrashank, provides all the framework resources.
 
-This static class, the Vibrashank component, owns a single cursor that it offers the following getters and setters to:
+This static class, the Vibrashank component, owns a single cursor that it offers the following getters and setters to (in pseudo-code, as are all the code references here):
 * `.data.get([some-cursor-path], [some-component-instance])`
 * `.data.set([some-cursor-path], [some-value], [some-component-instance], [some-update-type] /* optional */`
 * `.fetch([some endpoint], { [some-cursor-path], /*optional*/, [some-component-instance] /* required if the preceeding parameter was supplied */, [some-update-type] /*optional*/ } /* optional */ )`
