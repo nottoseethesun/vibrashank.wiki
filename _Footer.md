@@ -1,1 +1,1 @@
-[Chat (gitter)](https://gitter.im/christopherbalz/vibrashank)  [Project Home](https://github.com/christopherbalz/vibrashank)
+[Chat (gitter)](https://gitter.im/christopherbalz/vibrashank)  [Website](http://christopherbalz.github.io/vibrashank/) [Project Home](https://github.com/christopherbalz/vibrashank)
