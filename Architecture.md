@@ -10,7 +10,9 @@ It can also optionally make updates onto the Web browser's screen area, via tool
 
 1. Vibrashank provides a minimal solution to the problem of building a data-flow-based Web app, and by extension due to its use of React, iOS and Android native apps as well.
 1. Vibrashank supports a data-flow architecture by not changing the view unless the application data (including the user interface state) changes.  
-1. Vibrashank works well with React by offering an avenue that is orthogonal to React for writes to the application data, so that for example writes to React component props from within the prop-supporting component are not necessary to change application state. 
+1. Vibrashank works well with React by:
+   1. Offering an avenue that is orthogonal to React for writes to the application data, so that for example writes to React component props from within the prop-supporting component are not necessary to change application state. 
+   1. Not touching the internals of React (or Reagent).
 1. Vibrashank supports encapsulation by only allowing a given component access to the application data that belongs to a given component.
 1. Vibrashank supports data transformation of asynchronously-received payloads (such as server responses) in the simplest way possible: It uses "channels" from CSP (like Go blocks), and handles ordering of transformation operations via registration of pipeable transform modules to data update types.
 1. Vibrashank's use of a simple Cursor layer for the application data allows the clean addition of Demand Driven APIs.
