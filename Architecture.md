@@ -1,23 +1,28 @@
 # Layer View
 
 ## Overview
-All the code described here can run on the Web browser.  This code can be initially served from a Web server, and can fetch data updates from remote http-based endpoints.  The system can optionally make updates onto the Web browser's screen area, via tools that provide high-fidelity access to the W3C DOM and HTML.  CSS files can be pulled in as well by the Web page that requires this system, and will work as expected, but are orthogonal to this system.
+
+All the code described here can run on the Web browser.  This code can be initially served from a Web server, and can fetch data updates from remote http-based endpoints.  The system can optionally make updates onto the Web browser's screen area, via tools that provide high-fidelity access to the W3C DOM and HTML.  
+
+CSS files can be pulled in as well by the Web page that requires this system, and will work as expected, but are orthogonal to this system.
 
 ## Detail
-A global, static class that is a React/Reagent/hiccup component, Vibrashank, provides all the framework resources.
+
+A global, static class that is a [Reagent](https://github.com/reagent-project/reagent) component, Vibrashank, provides all the framework resources.
 
 This static class, the Vibrashank component, owns a single cursor that it offers the following getters and setters to (in pseudo-code, as are all the code references here):
 * `.data.get([some-cursor-path], [some-component-instance])`
 * `.data.set([some-cursor-path], [some-value], [some-component-instance], [some-update-type] /* optional */`
 * `.fetch([some endpoint], { [some-cursor-path], /*optional*/, [some-component-instance] /* required if the preceeding parameter was supplied */, [some-update-type] /*optional*/ } /* optional */ )`
 
-A Vibrashank App (the "App") is entered in hiccup format as a child of the Vibrashank component.
+A Vibrashank App (the "App") is entered in [hiccup](https://github.com/weavejester/hiccup) format as a child of the Vibrashank component.
 
 A list of cursor paths to the global cursor is provided to Vibrashank (the Vibrashank component) as a React 'prop' of type `Array`, called `appProps`. 
 
 # Sequence View
 
 ## Initialization
+
 At initialization time of the Vibrashank app, the Vibrashank component dereferences all the values of the various cursor locations specified in `appProps`, initializes its child, the App, with these values.
 
 ## Run-Time
@@ -34,4 +39,4 @@ Data transformation is done via Data Transformation modules.  These can be any c
 
 ### Fetch
 
-`fetch` works the same as `set`, except that it additionally expects to set the data after it is  received asynchronously. 
+`fetch` works the same as `set`, except that it additionally expects to set the data after it is  received asynchronously.
