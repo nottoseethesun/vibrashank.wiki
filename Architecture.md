@@ -8,7 +8,7 @@ It can also optionally make updates onto the Web browser's screen area, via tool
 
 ### Advantages
 
-1. Vibrashank provides a minimal solution to the problem of building a data-flow-based Web app, and by extension due to its use of React, iOS and Android native apps as well.
+1. Vibrashank provides a minimal solution to the architectural problem of building a data-flow-based Web app, and by extension due to its use of React, iOS and Android native apps as well.
 1. Vibrashank supports a data-flow architecture by not changing the view unless the application data (including the user interface state) changes.  
 1. Vibrashank works well with React by:
    1. Offering an avenue that is orthogonal to React for writes to the application data, so that for example writes to React component props from within the prop-supporting component are not necessary to change application state. 
